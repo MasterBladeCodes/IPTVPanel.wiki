@@ -1,4 +1,4 @@
-Better than all expensive panels XtremeCodes,FULLiptv 
+* Better than all expensive panels XtreamCodes,FULLiptv 
 Unlimited channel numbers you can add 
 Great security,you can use two step verification to acess admin panel 
 You can add VOD content direct from YOUTUBE,Plex etc. just copy a link add put in panel 
